@@ -1,0 +1,13 @@
+.green{
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+.pre{
+    font-family:'Gill sans' ,sans-serif;
+    color: greenyellow;
+    text-align: center;
+}
+.body{
+    background-color: darkslateblue;
+}
